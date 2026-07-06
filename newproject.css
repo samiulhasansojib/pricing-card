@@ -1,0 +1,32 @@
+.pricing-card{
+    width: 220px;
+    background-color: #71e910;
+    border: 1px solid #24abe0;
+    border-radius: 12px;
+    padding: 60px;
+}
+header{
+    font-size: 22px;
+    font-weight:bold;
+    color:black;
+}
+s{
+  color:  #94a3b8;  
+}
+sub{
+   color:rgb(12, 12, 12) ;
+font-family:15px;
+}
+button{width: 80%;
+   background-color: #fa1cef;
+   padding:1px;
+   border-radius:10px;
+   border:none;
+}
+ul{
+   
+    padding: 0px;
+}
+li{
+    margin-bottom: 10px;
+}
